@@ -13,6 +13,14 @@
 	"upload_source_maps": true,
 	"compatibility_flags": [
 		"nodejs_compat"
+	],
+	"d1_databases": [
+		{
+			"binding": "uzreg_db",
+			"database_name": "uzreg-db",
+			"database_id": "04c91512-dd8e-4036-adf9-a57e14b81e11",
+			"remote": true
+		}
 	]
 	/**
 	 * Smart Placement
